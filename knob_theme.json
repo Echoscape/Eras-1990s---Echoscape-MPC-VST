@@ -1,0 +1,17 @@
+{
+ "knobs": {
+  "rust": {
+   "type": "metal",
+   "cap": "rust",
+   "seed": 7
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "rust"
+  }
+ },
+ "stomp": "ff8a2a",
+ "rocker": "ff8a2a",
+ "frames": 64
+}

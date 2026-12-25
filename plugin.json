@@ -1,0 +1,34 @@
+{
+  "name": "ERAs 1990s",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "E0wN",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ERAs 1990s",
+  "knobs": [
+    {
+      "parameter": 27,
+      "label": "Drive"
+    },
+    {
+      "parameter": 1,
+      "label": "Mix"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "shiftKnobs": [],
+  "file32": "VST/eras-1990s-arm32.so",
+  "file64": "VST/eras-1990s-arm64.so",
+  "description": "ERAs 1990s: a ten-section multi-effect modelled on the sound of the 1990s: input preamp and mic, pitch, distortion (with NAM loader), delay, modulation, amp (built-in models or NAM), cab (built-in or IR), dynamics, reverb (algorithms or IR) and a master tape/console stage with EQ. 49 presets for guitar, bass, drums, vocals, mix bus and mastering. Includes a Seattle Grunge preset folder.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
